@@ -3,7 +3,7 @@
 **Native screenshots and annotations for macOS.** Capture a region, mark it up, and copy or save it without leaving your workflow.
 
 [![macOS CI](https://github.com/owlCoder/lunarium/actions/workflows/macos.yml/badge.svg)](https://github.com/owlCoder/lunarium/actions/workflows/macos.yml)
-[![MIT License](https://img.shields.io/badge/license-MIT-818cf8.svg)](LICENSE)
+[![Apache-2.0 License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![macOS](https://img.shields.io/badge/macOS-14%2B-blue.svg)](https://github.com/owlCoder/lunarium/releases)
 [![Apple Silicon](https://img.shields.io/badge/Apple%20Silicon-arm64-blueviolet.svg)](https://github.com/owlCoder/lunarium/releases)
 
@@ -102,4 +102,4 @@ Please remove private information from screenshots and logs. Report vulnerabilit
 
 ## License
 
-[MIT](LICENSE) © 2026 Lunarium contributors. Lunarium is an independent open-source project.
+[Apache-2.0](LICENSE). Originally created by Danijel Jovanović, [Stative Software Solutions](https://stative.nl). If you distribute this work, or a work based on it, keep the [NOTICE](NOTICE) file.
